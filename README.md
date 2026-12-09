@@ -10,10 +10,10 @@
 Configuraciones y mapas de teclas personales para [QMK Firmware](https://qmk.fm/), organizados como
 un [espacio de usuario externo](https://docs.qmk.fm/newbs_external_userspace).
 
-|                           EVA-01 · Sofle RGB                           |                             EVA-02 · Corne                             |
-| :--------------------------------------------------------------------: | :--------------------------------------------------------------------: |
-|                 ![EVA-01 helmet](docs/eva01-icon.png)                  |                 ![EVA-02 helmet](docs/eva02-icon.png)                  |
-| [EVA-01 keymap](keyboards/sofle/v2/keymaps/themakunga_eva01/readme.md) | [EVA-02 keymap](keyboards/corne/v2/keymaps/themakunga_eva02/readme.md) |
+|                           EVA-01 · Sofle RGB                           |                             EVA-02 · Corne                             |                            EVA-08 · R87 Pro                             |
+| :--------------------------------------------------------------------: | :--------------------------------------------------------------------: | :---------------------------------------------------------------------: |
+|                    ![EVA-01 helmet](docs/eva01.png)                    |                    ![EVA-02 helmet](docs/eva02.png)                    |                    ![EVA-08 helmet](docs/eva08.png)                     |
+| [EVA-01 keymap](keyboards/sofle/v2/keymaps/themakunga_eva01/readme.md) | [EVA-02 keymap](keyboards/corne/v2/keymaps/themakunga_eva02/readme.md) | [EVA-08 keymap](keyboards/r87pro/v1/keymaps/themakunga_eva08/readme.md) |
 
 ## Teclados registrados
 
@@ -49,9 +49,9 @@ keyboards/
     └── keymaps/themakunga_eva08/
 ```
 
-## Distribución de eva01
+## Distribución de EVA-01
 
-![Distribución física de eva01: capa base, L2 de símbolos y L3 de funciones, multimedia y RGB](docs/eva01-layout.svg)
+![Distribución física de EVA-01: capa base, L2 de símbolos y L3 de funciones, multimedia y RGB](docs/eva01-layout.svg)
 
 La imagen muestra cada capa por separado, con la posición física de las 58 teclas y los dos
 pulsadores de los codificadores. Las teclas atenuadas heredan la acción de la capa base. Los
@@ -75,9 +75,9 @@ acciones `KC_DOWN` en Arriba; la imagen muestra ese resultado. En la base, Abajo
 Firmware builds use QMK revision `b1aea2556040c28d58d611c8aef0082b5780bb6d` (0.34.5). Verify the
 physical board and controller before flashing firmware.
 
-## Distribución de eva02
+## Distribución de EVA-02
 
-![Distribución de eva02: base QWERTY, L2 de números y símbolos y L3 de funciones y multimedia](docs/eva02-layout.svg)
+![Distribución de EVA-02: base QWERTY, L2 de números y símbolos y L3 de funciones y multimedia](docs/eva02-layout.svg)
 
 The 42-key Corne v2 targets Pro Micro ATmega32U4 and keeps EVA01's letter columns, Ctrl on the A row
 and three layers. From left to right, its thumb keys are **Command · L2 · Space/Enter** on the left
@@ -278,7 +278,7 @@ versión publicada. El flujo no publica cambios en `main` ni graba firmware en e
 | [`users/`](users/)         | Shared user or application configuration |
 | [`qmk.json`](qmk.json)     | QMK userspace build targets              |
 | [`Makefile`](Makefile)     | Documented build and validation targets  |
-| [`docs/`](docs/)           | Usage and development guides             |
+| [`docs/`](docs/)           | Guides, EVA icons and layout diagrams    |
 
 The default branch is `main`. Use the tracked manifests and scripts above when preparing changes;
 keep local credentials and generated files out of commits.
