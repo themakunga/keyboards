@@ -35,14 +35,14 @@ class MakefileTests(unittest.TestCase):
         for args in [(), ("help",)]:
             result = self.make(*args)
             self.assertEqual(result.returncode, 0, result.stderr)
-            for word in ["setup", "update", "build", "flash", "eva01", "eva02"]:
+            for word in ["setup", "update", "build", "flash", "eva01", "eva02", "eva08"]:
                 self.assertIn(word, result.stdout)
             self.assertNotIn("flash-left", result.stdout)
             self.assertNotIn("flash-right", result.stdout)
         self.assertFalse(self.calls.exists())
 
     def test_build_and_flash_use_the_shared_image(self):
-        for keyboard, board in [("eva01", "sofle/v2"), ("eva02", "corne/v2")]:
+        for keyboard, board in [("eva01", "sofle/v2"), ("eva02", "corne/v2"), ("eva08", "r87pro/v1")]:
             for action, command in [
                 ("build", "compile"),
                 ("flash", "flash"),
@@ -71,9 +71,10 @@ class MakefileTests(unittest.TestCase):
                 self.assertFalse(self.calls.exists())
 
     def test_dry_run_does_not_call_qmk(self):
-        result = self.make("-n", "flash", "eva01")
-        self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn("qmk flash -kb sofle/v2 -km themakunga_eva01", result.stdout)
+        for keyboard, board in [("eva01", "sofle/v2"), ("eva08", "r87pro/v1")]:
+            result = self.make("-n", "flash", keyboard)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn(f"qmk flash -kb {board} -km themakunga_{keyboard}", result.stdout)
         self.assertFalse(self.calls.exists())
 
     def firmware(self):
@@ -89,8 +90,8 @@ class MakefileTests(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stderr)
         expected = [f"config user.qmk_home={firmware}", f"config user.overlay_dir={ROOT}", "userspace-doctor"]
         self.assertEqual(self.calls.read_text().splitlines(), expected * 2)
-        for family in ["sofle", "corne"]:
-            self.assertEqual((firmware / "keyboards" / family / "v2").resolve(), ROOT / "keyboards" / family / "v2")
+        for family, version in [("sofle", "v2"), ("corne", "v2"), ("r87pro", "v1")]:
+            self.assertEqual((firmware / "keyboards" / family / version).resolve(), ROOT / "keyboards" / family / version)
 
     def test_update_links_without_changing_qmk_configuration(self):
         firmware = self.firmware()
@@ -100,6 +101,7 @@ class MakefileTests(unittest.TestCase):
         self.assertFalse(self.calls.exists())
         self.assertTrue((firmware / "keyboards/sofle/v2").is_symlink())
         self.assertTrue((firmware / "keyboards/corne/v2").is_symlink())
+        self.assertTrue((firmware / "keyboards/r87pro/v1").is_symlink())
 
     def fake_git(self):
         git = Path(self.directory.name) / "git"

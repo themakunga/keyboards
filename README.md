@@ -17,13 +17,14 @@ un [espacio de usuario externo](https://docs.qmk.fm/newbs_external_userspace).
 
 ## Teclados registrados
 
-| Keyboard  | Version | QMK target | Keymap             | Documentation                                                                      |
-| --------- | ------- | ---------- | ------------------ | ---------------------------------------------------------------------------------- |
-| Sofle RGB | v2      | `sofle/v2` | `themakunga_eva01` | [Hardware, layout and OLED](keyboards/sofle/v2/keymaps/themakunga_eva01/readme.md) |
-| Corne     | v2      | `corne/v2` | `themakunga_eva02` | [Hardware, layout and OLED](keyboards/corne/v2/keymaps/themakunga_eva02/readme.md) |
+| Keyboard                | Version | QMK target  | Keymap             | Documentation                                                                      |
+| ----------------------- | ------- | ----------- | ------------------ | ---------------------------------------------------------------------------------- |
+| Sofle RGB               | v2      | `sofle/v2`  | `themakunga_eva01` | [Hardware, layout and OLED](keyboards/sofle/v2/keymaps/themakunga_eva01/readme.md) |
+| Corne                   | v2      | `corne/v2`  | `themakunga_eva02` | [Hardware, layout and OLED](keyboards/corne/v2/keymaps/themakunga_eva02/readme.md) |
+| RK Royal Kludge R87 Pro | v1      | `r87pro/v1` | `themakunga_eva08` | [Hardware and layout](keyboards/r87pro/v1/keymaps/themakunga_eva08/readme.md)      |
 
-`users/eva/` contains the shared OLED code and font. Each keyboard builds one firmware image for
-both halves. EVA01's portrait left display shows the layer name, a stack highlighting only the
+`users/eva/` contains the shared OLED code and font. Each split keyboard builds one firmware image
+for both halves. EVA01's portrait left display shows the layer name, a stack highlighting only the
 selected layer and a bordered Command/Option/Control/Shift grid. Its portrait right display shows
 Luna and the last three transmitted keyboard outputs. EVA02 keeps its full portrait layout on both
 sides: layer, Luna, modifiers and two outputs. Held modifiers invert their icons; shortcut flags
@@ -40,9 +41,12 @@ keyboards/
 ├── sofle/v2/
 │   ├── keyboard.json
 │   └── keymaps/themakunga_eva01/
-└── corne/v2/
+├── corne/v2/
+│   ├── keyboard.json
+│   └── keymaps/themakunga_eva02/
+└── r87pro/v1/
     ├── keyboard.json
-    └── keymaps/themakunga_eva02/
+    └── keymaps/themakunga_eva08/
 ```
 
 ## Distribución de eva01
@@ -86,6 +90,26 @@ navigation, multimedia and RGB. All four arrows remain on H/J/K/L of L3. See the
 [EVA02 guide](keyboards/corne/v2/keymaps/themakunga_eva02/readme.md) for hardware requirements; the
 standard controller profile is not for RP2040.
 
+## EVA08 · R87 Pro
+
+![EVA08 base layout with macOS modifier positions](docs/eva08-layout.svg)
+
+EVA08 is the RK Royal Kludge R87 Pro TKL keymap for macOS with an ISO Latin American Spanish layout.
+Select the Latin American Spanish input source in macOS and identify the keyboard as ISO. From left
+to right, the modifiers around Space are Control, Option, Command, Space, Command, Option, Fn as
+Option and Control. Fn is between right Option and right Control. Symbol output on macOS has not yet
+been verified against the key legends.
+
+| Physical key                         | macOS action                        |
+| ------------------------------------ | ----------------------------------- |
+| Left Ctrl · Win · Alt                | Control · Option · Command          |
+| Right Alt · adjacent key · Fn · Ctrl | Command · Option · Option · Control |
+
+The definition follows the R87 Pro ISO source for WB32FQ95 and VID/PID `342D:E4AE`. Confirm that
+your board matches before flashing. RGB defaults to a moving rainbow on fresh QMK settings; saved
+settings can override it. See the
+[EVA08 guide](keyboards/r87pro/v1/keymaps/themakunga_eva08/readme.md).
+
 ## Comprobaciones del repositorio
 
 Con `pre-commit` disponible, activa los controles de Git:
@@ -95,11 +119,11 @@ pre-commit install
 pre-commit run --all-files
 ```
 
-Los controles verifican los mapas de ambos teclados, la imagen de eva02, el módulo OLED compartido,
-YAML, JSON, formato, Markdown, ortografía en inglés y español, claves privadas y archivos grandes.
-El control de mensajes exige Conventional Commits, por ejemplo `feat: add keyboard keymap`. GitHub
-Actions ejecuta las mismas comprobaciones de archivos al publicar cambios y en las solicitudes de
-integración.
+Los controles verifican los mapas de los teclados registrados, la imagen de eva02, el módulo OLED
+compartido, YAML, JSON, formato, Markdown, ortografía en inglés y español, claves privadas y
+archivos grandes. El control de mensajes exige Conventional Commits, por ejemplo
+`feat: add keyboard keymap`. GitHub Actions ejecuta las mismas comprobaciones de archivos al
+publicar cambios y en las solicitudes de integración.
 
 La comprobación de Sofle necesita Python 3 y un compilador de C (`cc`):
 
@@ -124,7 +148,7 @@ then places the completed checkout at `QMK_HOME`. A failed download leaves the d
 and can be retried. Existing checkouts are preserved; an incomplete directory or conflicting link is
 rejected rather than overwritten.
 
-Setup then links both keyboard revisions, saves QMK's firmware/userspace paths and runs
+Setup then links the keyboard revisions, saves QMK's firmware/userspace paths and runs
 `qmk userspace-doctor`. QMK CLI and the compiler tools must already be available. Missing QMK CLI is
 reported before downloading anything; activate the declared QMK toolchain first. Setup does not
 install packages, switch system configuration or flash hardware.
@@ -140,16 +164,17 @@ families and Sofle callbacks. Repeated runs are safe; conflicting files or links
 Source changes are visible immediately through the links. This command does not fetch newer QMK
 revisions or update firmware on a connected keyboard.
 
-The two shared targets work with standard QMK commands and userspace builds:
+The registered targets work with standard QMK commands and userspace builds:
 
 ```sh
 qmk compile -kb sofle/v2 -km themakunga_eva01
 qmk compile -kb corne/v2 -km themakunga_eva02
+qmk compile -kb r87pro/v1 -km themakunga_eva08
 qmk userspace-compile
 ```
 
-`qmk.json` registers both keyboard targets. CI uses the same link-update target and the standard QMK
-userspace workflow, producing the `Firmware` artifact consumed by releases.
+`qmk.json` registers all three keyboard targets. CI uses the same link-update target and the
+standard QMK userspace workflow, producing the `Firmware` artifact consumed by releases.
 
 ## Build and flash with Make
 
@@ -166,14 +191,38 @@ make build eva01
 make flash eva01
 make build eva02
 make flash eva02
+make build eva08
+make flash eva08
 ```
 
 `make` without arguments shows help. `make build eva01` compiles one Sofle image,
 `sofle_v2_themakunga_eva01.hex`; `make build eva02` compiles one Corne image,
-`corne_v2_themakunga_eva02.hex`. Use the same image for both physical halves. `make flash eva01` or
-`make flash eva02` compiles the matching shared target and flashes only the connected half. Run the
-same command again with the other half connected. Choose exactly one keyboard per command; invalid
-arguments fail before QMK runs. The old `flash-left`/`flash-right` commands are removed.
+`corne_v2_themakunga_eva02.hex`. `make build eva08` compiles the RK R87 Pro image when the hardware
+definition is compatible with the configured QMK checkout. Use the same Sofle or Corne image for
+both physical halves. `make flash eva01` or `make flash eva02` compiles the matching shared target
+and flashes only the connected half; run the same command again with the other half connected.
+`eva08` is a non-split keyboard; verify its controller, bootloader and vendor QMK source before
+flashing. Once the hardware definition is verified, connect it by USB and run `make flash eva08`;
+this invokes `qmk flash -kb r87pro/v1 -km themakunga_eva08`. Follow the QMK bootloader prompt. With
+the original RK firmware, its documented DFU procedure is to hold Fn + right Shift + Esc while
+connecting USB. The EVA08 keymap assigns Fn to Option, so that shortcut may not work afterward; use
+the bootloader procedure below for subsequent flashes. Choose exactly one keyboard per command;
+invalid arguments fail before QMK runs. The old `flash-left`/`flash-right` commands are removed.
+
+### EVA08 · Enter DFU
+
+1. Check that the keyboard matches VID/PID `342D:E4AE` and confirm its recovery method. Connect it
+   in wired mode, using a USB data cable.
+2. From this repository, run `make flash eva08` and wait for QMK to prompt for the bootloader.
+3. Disconnect the keyboard. With the original RK firmware, hold **Fn + right Shift + Esc** while
+   reconnecting USB. Release the keys when the bootloader is detected. See the
+   [RK firmware guide](https://en.rkgaming.com/news/42/).
+4. With EVA08 installed, Fn sends Option. The
+   [ISO source's bootloader instructions](https://github.com/hangshengkeji/qmk_firmware/tree/master/keyboards/rk/R87Pro/iso)
+   describe holding **Esc** while connecting USB, or holding the PCB reset switch while connecting
+   USB. Bootmagic with Esc clears persistent QMK settings, including saved VIA mappings and RGB
+   settings. These methods have not been tested on this physical keyboard.
+5. Leave USB connected until QMK reports that flashing is complete.
 
 For flashing, disconnect power before changing the split cable. Connect only the intended half over
 USB, run its flash command and follow QMK's bootloader/reset prompt. Repeat for the other half, then
@@ -211,7 +260,7 @@ promociones manuales, otros commits nuevos también incrementan el parche. Se in
 integración, por lo que cuentan los Conventional Commits de las ramas integradas. En un repositorio
 sin etiquetas, un primer `feat` produce `v0.1.0`.
 
-The workflow compiles both shared keyboard targets, downloads the firmware and atomically creates
+The workflow compiles the registered keyboard targets, downloads the firmware and atomically creates
 `release/vMAJOR.MINOR.PATCH` and tag `vMAJOR.MINOR.PATCH` at the selected revision. It creates a
 GitHub draft release, attaches the generated `.hex`, `.bin` and `.uf2` files and publishes only
 after all uploads finish. Download the matching keyboard image from

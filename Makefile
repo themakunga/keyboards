@@ -2,18 +2,19 @@
 
 QMK_HOME ?= $(HOME)/qmk_firmware
 
-KEYBOARDS := eva01 eva02
+KEYBOARDS := eva01 eva02 eva08
 BOARD_eva01 := sofle/v2
 BOARD_eva02 := corne/v2
+BOARD_eva08 := r87pro/v1
 ACTION := $(filter build flash,$(MAKECMDGOALS))
 KEYBOARD := $(word 2,$(MAKECMDGOALS))
 
 ifneq ($(ACTION),)
 ifneq ($(words $(MAKECMDGOALS)),2)
-$(error Usage: make <build|flash> <eva01|eva02>)
+$(error Usage: make <build|flash> <eva01|eva02|eva08>)
 endif
 ifneq ($(firstword $(MAKECMDGOALS)),$(ACTION))
-$(error Put the action first: make <build|flash> <eva01|eva02>)
+$(error Put the action first: make <build|flash> <eva01|eva02|eva08>)
 endif
 ifneq ($(filter $(KEYBOARD),$(KEYBOARDS)),$(KEYBOARD))
 $(error Unknown keyboard '$(KEYBOARD)'; choose $(KEYBOARDS))
@@ -38,9 +39,10 @@ help:
 	  '  update             Refresh local keyboard links in QMK' \
 	  '  build eva01        Compile the shared firmware' \
 	  '  flash eva01        Compile and flash the connected half' \
+	  '  flash eva08        Compile and flash the R87 Pro via QMK' \
 	  '  help               Show this help (default)' '' \
 	  'Keyboards: $(KEYBOARDS)' \
-	  'Each keyboard uses one image for both halves; run flash once per connected half.' \
+	  'Split keyboards use one image for both halves; run flash once per connected half.' \
 	  'Requires QMK CLI and Git; setup creates a missing firmware checkout.' \
 	  'Override the checkout with QMK_HOME=/path/to/qmk_firmware.'
 

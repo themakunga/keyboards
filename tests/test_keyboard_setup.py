@@ -14,7 +14,11 @@ class KeyboardSetupTests(unittest.TestCase):
         userspace = json.loads((ROOT / "qmk.json").read_text())
         targets = userspace["build_targets"]
         self.assertEqual(targets, [[board, f"themakunga_{name}"]
-                                   for board, name in [("sofle/v2", "eva01"), ("corne/v2", "eva02")]])
+                                   for board, name in [
+                                       ("sofle/v2", "eva01"),
+                                       ("corne/v2", "eva02"),
+                                       ("r87pro/v1", "eva08"),
+                                   ]])
         for keyboard, keymap in targets:
             self.assertTrue((ROOT / "keyboards" / keyboard / "keyboard.json").is_file())
             self.assertTrue((ROOT / "keyboards" / keyboard / "keymaps" / keymap / "keymap.c").is_file())
@@ -29,8 +33,8 @@ class KeyboardSetupTests(unittest.TestCase):
             for _ in range(2):
                 subprocess.run(["sh", "scripts/link-keyboards.sh"], cwd=ROOT, env=env, check=True, capture_output=True)
             self.assertEqual(callbacks.read_text(), "upstream callbacks")
-            for family in ["sofle", "corne"]:
-                self.assertEqual((firmware / "keyboards" / family / "v2").resolve(), ROOT / "keyboards" / family / "v2")
+            for family, version in [("sofle", "v2"), ("corne", "v2"), ("r87pro", "v1")]:
+                self.assertEqual((firmware / "keyboards" / family / version).resolve(), ROOT / "keyboards" / family / version)
 
     def test_setup_rejects_existing_definitions_and_broken_links(self):
         for broken_link in [False, True]:

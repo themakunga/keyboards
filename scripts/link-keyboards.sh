@@ -13,3 +13,13 @@ for family in sofle corne; do
         ln -s "$source" "$target"
     fi
 done
+
+family=r87pro
+source="$root/keyboards/$family/v1"
+target="$QMK_HOME/keyboards/$family/v1"
+mkdir -p "$QMK_HOME/keyboards/$family"
+if [ -e "$target" ] || [ -L "$target" ]; then
+    [ "$target" -ef "$source" ] || { echo "Refusing to replace $target" >&2; exit 1; }
+else
+    ln -s "$source" "$target"
+fi

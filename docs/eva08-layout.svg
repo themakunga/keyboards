@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="535" viewBox="0 0 1200 535" role="img" aria-labelledby="title desc">
+<title id="title">EVA08 · R87 Pro ISO layout</title>
+<desc id="desc">Base keymap and macOS modifiers. The Fn position sends Option. Punctuation keys are labelled with HID positions because macOS determines characters.</desc>
+<rect width="1200" height="535" rx="20" fill="#1A1B26"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="30" y="45" fill="#BB9AF7" font-size="30" font-weight="bold">EVA08</text>
+<text x="145" y="44" fill="#C0CAF5" font-size="18">R87 Pro · macOS · ISO Latin American · Base</text>
+<path d="M30 67 H1170" stroke="#414868"/>
+<g><title>KC_ESC</title><rect x="30" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="57.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Esc</text></g>
+<g><title>KC_F1</title><rect x="105" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="132.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F1</text></g>
+<g><title>KC_F2</title><rect x="165" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="192.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F2</text></g>
+<g><title>KC_F3</title><rect x="225" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="252.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F3</text></g>
+<g><title>KC_F4</title><rect x="285" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="312.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F4</text></g>
+<g><title>KC_F5</title><rect x="360" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="387.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F5</text></g>
+<g><title>KC_F6</title><rect x="420" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="447.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F6</text></g>
+<g><title>KC_F7</title><rect x="480" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="507.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F7</text></g>
+<g><title>KC_F8</title><rect x="540" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="567.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F8</text></g>
+<g><title>KC_F9</title><rect x="615" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="642.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F9</text></g>
+<g><title>KC_F10</title><rect x="675" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="702.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F10</text></g>
+<g><title>KC_F11</title><rect x="735" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="762.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F11</text></g>
+<g><title>KC_F12</title><rect x="795" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="822.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F12</text></g>
+<g><title>KC_CALC</title><rect x="870" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="897.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Calc</text></g>
+<g><title>KC_PSCR</title><rect x="945" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="972.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">PrtSc</text></g>
+<g><title>KC_SCRL</title><rect x="1005" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="1032.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">ScrLk</text></g>
+<g><title>KC_PAUS</title><rect x="1065" y="95" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="1092.5" y="127.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Pause</text></g>
+<g><title>ES_PIPE</title><rect x="30" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="57.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">GRV</text></g>
+<g><title>ES_1</title><rect x="90" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="117.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">1</text></g>
+<g><title>ES_2</title><rect x="150" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="177.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">2</text></g>
+<g><title>ES_3</title><rect x="210" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="237.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">3</text></g>
+<g><title>ES_4</title><rect x="270" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="297.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">4</text></g>
+<g><title>ES_5</title><rect x="330" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="357.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">5</text></g>
+<g><title>ES_6</title><rect x="390" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="417.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">6</text></g>
+<g><title>ES_7</title><rect x="450" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="477.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">7</text></g>
+<g><title>ES_8</title><rect x="510" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="537.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">8</text></g>
+<g><title>ES_9</title><rect x="570" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="597.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">9</text></g>
+<g><title>ES_0</title><rect x="630" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="657.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">0</text></g>
+<g><title>ES_QUOT</title><rect x="690" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="717.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">MINS</text></g>
+<g><title>ES_IQUE</title><rect x="750" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="777.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">EQL</text></g>
+<g><title>KC_BSPC</title><rect x="810" y="170" width="115" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="867.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Delete</text></g>
+<g><title>KC_INS</title><rect x="945" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="972.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Ins</text></g>
+<g><title>KC_HOME</title><rect x="1005" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="1032.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Home</text></g>
+<g><title>KC_PGUP</title><rect x="1065" y="170" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="1092.5" y="202.5" text-anchor="middle" font-size="14" fill="#E1E7FF">PgUp</text></g>
+<g><title>KC_TAB</title><rect x="30" y="230" width="85" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="72.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Tab</text></g>
+<g><title>ES_Q</title><rect x="120" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="147.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Q</text></g>
+<g><title>ES_W</title><rect x="180" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="207.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">W</text></g>
+<g><title>ES_E</title><rect x="240" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="267.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">E</text></g>
+<g><title>ES_R</title><rect x="300" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="327.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">R</text></g>
+<g><title>ES_T</title><rect x="360" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="387.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">T</text></g>
+<g><title>ES_Y</title><rect x="420" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="447.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Y</text></g>
+<g><title>ES_U</title><rect x="480" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="507.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">U</text></g>
+<g><title>ES_I</title><rect x="540" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="567.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">I</text></g>
+<g><title>ES_O</title><rect x="600" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="627.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">O</text></g>
+<g><title>ES_P</title><rect x="660" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="687.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">P</text></g>
+<g><title>ES_ACUT</title><rect x="720" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="747.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">LBRC</text></g>
+<g><title>ES_PLUS</title><rect x="780" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="807.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">RBRC</text></g>
+<g><title>KC_ENT</title><rect x="840" y="230" width="70" height="115" rx="6" fill="#24283B" stroke="#414868"/><text x="875" y="292.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Return</text></g>
+<g><title>KC_DEL</title><rect x="945" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="972.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Del</text></g>
+<g><title>KC_END</title><rect x="1005" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="1032.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">End</text></g>
+<g><title>KC_PGDN</title><rect x="1065" y="230" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="1092.5" y="262.5" text-anchor="middle" font-size="14" fill="#E1E7FF">PgDn</text></g>
+<g><title>KC_CAPS</title><rect x="30" y="290" width="100" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="80" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Caps</text></g>
+<g><title>ES_A</title><rect x="135" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="162.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">A</text></g>
+<g><title>ES_S</title><rect x="195" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="222.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">S</text></g>
+<g><title>ES_D</title><rect x="255" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="282.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">D</text></g>
+<g><title>ES_F</title><rect x="315" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="342.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">F</text></g>
+<g><title>ES_G</title><rect x="375" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="402.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">G</text></g>
+<g><title>ES_H</title><rect x="435" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="462.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">H</text></g>
+<g><title>ES_J</title><rect x="495" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="522.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">J</text></g>
+<g><title>ES_K</title><rect x="555" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="582.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">K</text></g>
+<g><title>ES_L</title><rect x="615" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="642.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">L</text></g>
+<g><title>ES_NTIL</title><rect x="675" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="702.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Ñ</text></g>
+<g><title>ES_LCBR</title><rect x="735" y="290" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="762.5" y="322.5" text-anchor="middle" font-size="14" fill="#E1E7FF">QUOT</text></g>
+<g><title>ES_RCBR</title><rect x="795" y="290" width="40" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="815" y="322.5" text-anchor="middle" font-size="11" fill="#E1E7FF">NUHS</text></g>
+<g><title>KC_LSFT</title><rect x="30" y="350" width="130" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="95" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Shift</text></g>
+<g><title>ES_LABK</title><rect x="165" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="192.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">NUBS</text></g>
+<g><title>ES_Z</title><rect x="225" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="252.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Z</text></g>
+<g><title>ES_X</title><rect x="285" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="312.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">X</text></g>
+<g><title>ES_C</title><rect x="345" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="372.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">C</text></g>
+<g><title>ES_V</title><rect x="405" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="432.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">V</text></g>
+<g><title>ES_B</title><rect x="465" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="492.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">B</text></g>
+<g><title>ES_N</title><rect x="525" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="552.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">N</text></g>
+<g><title>ES_M</title><rect x="585" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="612.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">M</text></g>
+<g><title>ES_COMM</title><rect x="645" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="672.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">,</text></g>
+<g><title>ES_DOT</title><rect x="705" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="732.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">.</text></g>
+<g><title>ES_MINS</title><rect x="765" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="792.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">SLSH</text></g>
+<g><title>KC_RSFT</title><rect x="825" y="350" width="100" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="875" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Shift</text></g>
+<g><title>KC_UP</title><rect x="1005" y="350" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="1032.5" y="382.5" text-anchor="middle" font-size="14" fill="#E1E7FF">↑</text></g>
+<g><title>KC_LCTL</title><rect x="30" y="410" width="70" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="65" y="442.5" text-anchor="middle" font-size="11" fill="#E1E7FF">Control</text></g>
+<g><title>KC_LALT</title><rect x="105" y="410" width="70" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="140" y="442.5" text-anchor="middle" font-size="14" fill="#BB9AF7">Option</text></g>
+<g><title>KC_LGUI</title><rect x="180" y="410" width="70" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="215" y="442.5" text-anchor="middle" font-size="11" fill="#BB9AF7">Command</text></g>
+<g><title>KC_SPC</title><rect x="255" y="410" width="370" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="440" y="442.5" text-anchor="middle" font-size="14" fill="#E1E7FF">Space</text></g>
+<g><title>KC_RGUI</title><rect x="630" y="410" width="70" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="665" y="442.5" text-anchor="middle" font-size="11" fill="#BB9AF7">Command</text></g>
+<g><title>KC_RALT</title><rect x="705" y="410" width="70" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="740" y="442.5" text-anchor="middle" font-size="14" fill="#BB9AF7">Option</text></g>
+<g><title>Fn position: KC_RALT</title><rect x="780" y="410" width="70" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="815" y="437" text-anchor="middle" font-size="13" fill="#BB9AF7">Option</text><text x="815" y="453" text-anchor="middle" font-size="10" fill="#C0CAF5">Fn</text></g>
+<g><title>KC_RCTL</title><rect x="855" y="410" width="70" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="890" y="442.5" text-anchor="middle" font-size="11" fill="#E1E7FF">Control</text></g>
+<g><title>KC_LEFT</title><rect x="945" y="410" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="972.5" y="442.5" text-anchor="middle" font-size="14" fill="#E1E7FF">←</text></g>
+<g><title>KC_DOWN</title><rect x="1005" y="410" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="1032.5" y="442.5" text-anchor="middle" font-size="14" fill="#E1E7FF">↓</text></g>
+<g><title>KC_RGHT</title><rect x="1065" y="410" width="55" height="55" rx="6" fill="#24283B" stroke="#414868"/><text x="1092.5" y="442.5" text-anchor="middle" font-size="14" fill="#E1E7FF">→</text></g>
+<text x="30" y="493" font-size="14" fill="#C0CAF5">Fn position = Option · Purple = Command / Option · Punctuation labels show HID positions.</text>
+<text x="30" y="516" font-size="14" fill="#C0CAF5">macOS input source determines punctuation; the knob press sends Mute.</text>
+</g></svg>

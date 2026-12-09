@@ -2,6 +2,7 @@
   "userspace_version": "1.0",
   "build_targets": [
     ["sofle/v2", "themakunga_eva01"],
-    ["corne/v2", "themakunga_eva02"]
+    ["corne/v2", "themakunga_eva02"],
+    ["r87pro/v1", "themakunga_eva08"]
   ]
 }
