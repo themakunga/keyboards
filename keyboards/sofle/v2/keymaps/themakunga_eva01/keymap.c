@@ -40,7 +40,7 @@ const uint16_t PROGMEM encoder_map[][NUM_ENCODERS][NUM_DIRECTIONS] = {
     // L1 (símbolos): igual pero Alt
     [1] = {ENCODER_CCW_CW(A(KC_UP),   A(KC_DOWN)), ENCODER_CCW_CW(A(KC_LEFT), A(KC_RGHT))},
     // L2 (media): izq = volumen  |  der = brillo pantalla
-    [2] = {ENCODER_CCW_CW(KC_VOLD,    KC_VOLU),    ENCODER_CCW_CW(KC_BRMD,    KC_BRMU)},
+    [2] = {ENCODER_CCW_CW(KC_VOLU,    KC_VOLD),    ENCODER_CCW_CW(KC_BRMD,    KC_BRMU)},
 };
 
 void keyboard_post_init_user(void) { eva_oled_init(); }

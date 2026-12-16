@@ -61,7 +61,7 @@ encoders = re.findall(r'ENCODER_CCW_CW\(((?:[^()]|\([^()]*\))*)\)', keymap)
 assert [re.sub(r'\s+', '', value) for value in encoders] == [
     'S(KC_UP),S(KC_DOWN)', 'S(KC_LEFT),S(KC_RGHT)',
     'A(KC_UP),A(KC_DOWN)', 'A(KC_LEFT),A(KC_RGHT)',
-    'KC_VOLD,KC_VOLU', 'KC_BRMD,KC_BRMU',
+    'KC_VOLU,KC_VOLD', 'KC_BRMD,KC_BRMU',
 ]
 for family, name in [('sofle', 'eva01'), ('corne', 'eva02')]:
     keymap_path = repo / f'keyboards/{family}/v2/keymaps/themakunga_{name}'
